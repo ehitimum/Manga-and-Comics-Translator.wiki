@@ -4,3 +4,5 @@
 2. Easy to use with cross platform devices.
 3. Translate and update on real time.
 4. Easy to set up.
+
+See [[Development Roadmap|Development-Roadmap]] for shipped versions, phase acceptance checks and future targets.
